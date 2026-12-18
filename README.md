@@ -4,7 +4,7 @@
   - I know what you're thinking—*it's not as bad as it may sound*. ***it's not bad, actually.***
 
 ### I'm currently learning:
-- more Linux distributions day by day *(I've tested over a hundred by now)*. learning these distros are important for my Collection.
+- more Linux distributions day by day *(I've tested around a hundred by now)*. learning these distros are important for my Collection.
 > also, Python & Lua are definitely interesting.
 
 ### I've:
